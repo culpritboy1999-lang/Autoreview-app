@@ -11541,5 +11541,53 @@
     "repliedAt": null,
     "topics": [],
     "sentiment": "negative"
+  },
+  {
+    "id": 717,
+    "businessId": 1,
+    "googleReviewId": "demo-1796078826588-eoq9xo",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-11-30 22:47:06",
+    "fetchedAt": "2026-11-30 22:47:06",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-11-30 22:47:06",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 718,
+    "businessId": 2,
+    "googleReviewId": "demo-1796078826774-0f4zts",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-11-30 22:47:06",
+    "fetchedAt": "2026-11-30 22:47:06",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to The Rustic Spoon — can't wait to welcome you back!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-11-30 22:47:06",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 719,
+    "businessId": 4,
+    "googleReviewId": "demo-1796078826829-2o71wk",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-11-30 22:47:06",
+    "fetchedAt": "2026-11-30 22:47:06",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Urban Verde. See you again soon!\n— Urban Verde 🌱",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-11-30 22:47:06",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
