@@ -11509,5 +11509,37 @@
     "repliedAt": "2026-11-30 00:34:51",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 715,
+    "businessId": 1,
+    "googleReviewId": "demo-1796030288686-h5pxab",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-11-30 09:18:08",
+    "fetchedAt": "2026-11-30 09:18:08",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to Café Aroma — can't wait to welcome you back!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-11-30 09:18:08",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 716,
+    "businessId": 3,
+    "googleReviewId": "demo-1796030288832-e5ai4m",
+    "author": "Kata M.",
+    "rating": 1,
+    "text": "Honestly disappointing. Rude service and poor quality for the price.",
+    "postedAt": "2026-11-30 09:18:08",
+    "fetchedAt": "2026-11-30 09:18:08",
+    "status": "pending_approval",
+    "replyText": "Kata, we're truly sorry about your experience at Golden Crust Bakery — especially the service you received. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
   }
 ]
