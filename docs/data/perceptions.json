@@ -40,12 +40,12 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 161 reviews.",
+    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 162 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-11-29 09:41:25"
+    "generatedAt": "2026-11-30 00:34:51"
   },
   "2": {
-    "about": "The Rustic Spoon collects strongly positive feedback — about 55% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
+    "about": "The Rustic Spoon collects strongly positive feedback — about 56% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -53,23 +53,23 @@
       },
       {
         "name": "Great",
-        "why": "praised in 25+ reviews"
+        "why": "praised in 26+ reviews"
       },
       {
         "name": "Lovely",
-        "why": "praised in 25+ reviews"
+        "why": "praised in 26+ reviews"
       },
       {
         "name": "Food",
-        "why": "praised in 25+ reviews"
+        "why": "praised in 26+ reviews"
       },
       {
         "name": "Marks",
-        "why": "praised in 24+ reviews"
+        "why": "praised in 25+ reviews"
       },
       {
         "name": "Friendly",
-        "why": "praised in 24+ reviews"
+        "why": "praised in 25+ reviews"
       }
     ],
     "thingsToNotice": [
@@ -83,12 +83,12 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "55% positive · 13% mixed · 31% negative across 143 reviews.",
+    "sentimentSummary": "56% positive · 13% mixed · 31% negative across 144 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-11-29 09:41:25"
+    "generatedAt": "2026-11-30 00:34:51"
   },
   "3": {
-    "about": "Golden Crust Bakery collects strongly positive feedback — about 54% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
+    "about": "Golden Crust Bakery collects strongly positive feedback — about 55% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -127,9 +127,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "54% positive · 16% mixed · 30% negative across 127 reviews.",
+    "sentimentSummary": "55% positive · 16% mixed · 30% negative across 128 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-11-29 09:41:25"
+    "generatedAt": "2026-11-30 00:34:51"
   },
   "4": {
     "about": "Urban Verde collects strongly positive feedback — about 53% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
@@ -171,9 +171,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "53% positive · 15% mixed · 32% negative across 138 reviews.",
+    "sentimentSummary": "53% positive · 15% mixed · 32% negative across 139 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-11-29 09:41:25"
+    "generatedAt": "2026-11-30 00:34:51"
   },
   "5": {
     "about": "Danube Bites collects strongly positive feedback — about 60% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
@@ -184,23 +184,23 @@
       },
       {
         "name": "Enjoyed",
-        "why": "praised in 23+ reviews"
+        "why": "praised in 24+ reviews"
       },
       {
         "name": "Small",
-        "why": "praised in 23+ reviews"
+        "why": "praised in 24+ reviews"
       },
       {
         "name": "Hiccup",
-        "why": "praised in 23+ reviews"
+        "why": "praised in 24+ reviews"
       },
       {
         "name": "Wait",
-        "why": "praised in 23+ reviews"
+        "why": "praised in 24+ reviews"
       },
       {
         "name": "Quality",
-        "why": "praised in 23+ reviews"
+        "why": "praised in 24+ reviews"
       }
     ],
     "thingsToNotice": [
@@ -215,8 +215,8 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "60% positive · 14% mixed · 26% negative across 140 reviews.",
+    "sentimentSummary": "60% positive · 14% mixed · 26% negative across 141 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-11-29 09:41:25"
+    "generatedAt": "2026-11-30 00:34:51"
   }
 }
