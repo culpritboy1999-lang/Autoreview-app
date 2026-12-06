@@ -11941,5 +11941,21 @@
     "repliedAt": "2026-12-05 13:56:33",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 742,
+    "businessId": 1,
+    "googleReviewId": "demo-1796525649885-hr10ch",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-12-06 02:54:09",
+    "fetchedAt": "2026-12-06 02:54:09",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to Café Aroma — can't wait to welcome you back!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-06 02:54:10",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
