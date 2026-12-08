@@ -12133,5 +12133,37 @@
     "repliedAt": "2026-12-07 23:55:25",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 754,
+    "businessId": 4,
+    "googleReviewId": "demo-1796721445038-lit1es",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-08 09:17:25",
+    "fetchedAt": "2026-12-08 09:17:25",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Urban Verde. See you again soon!\n— Urban Verde 🌱",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-08 09:17:25",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 755,
+    "businessId": 5,
+    "googleReviewId": "demo-1796721445237-2p8t0l",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-08 09:17:25",
+    "fetchedAt": "2026-12-08 09:17:25",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to Danube Bites — can't wait to welcome you back!\n— Danube Bites crew 🧡",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-08 09:17:25",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
