@@ -12277,5 +12277,53 @@
     "repliedAt": "2026-12-09 06:00:11",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 763,
+    "businessId": 1,
+    "googleReviewId": "demo-1796851718128-0lm9zq",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-09 21:28:38",
+    "fetchedAt": "2026-12-09 21:28:38",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-09 21:28:38",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 764,
+    "businessId": 2,
+    "googleReviewId": "demo-1796851718279-ojx7wn",
+    "author": "Edit F.",
+    "rating": 3,
+    "text": "Decent overall. Some things were great, others need a bit of polish. A mixed visit.",
+    "postedAt": "2026-12-09 21:28:38",
+    "fetchedAt": "2026-12-09 21:28:38",
+    "status": "pending_approval",
+    "replyText": "Thank you for the balanced feedback, Edit. We hear you on the mixed experience and we're already working on it. We hope to welcome you back to The Rustic Spoon for a flawless visit.\n— The Rustic Spoon Team",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "mixed"
+  },
+  {
+    "id": 765,
+    "businessId": 4,
+    "googleReviewId": "demo-1796851718340-qbkf9w",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-09 21:28:38",
+    "fetchedAt": "2026-12-09 21:28:38",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Urban Verde. See you again soon!\n— Urban Verde 🌱",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-09 21:28:38",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
