@@ -12229,5 +12229,53 @@
     "repliedAt": "2026-12-08 21:28:58",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 760,
+    "businessId": 3,
+    "googleReviewId": "demo-1796796011229-9rhb5v",
+    "author": "Kata M.",
+    "rating": 1,
+    "text": "Honestly disappointing. Rude service and poor quality for the price.",
+    "postedAt": "2026-12-09 06:00:11",
+    "fetchedAt": "2026-12-09 06:00:11",
+    "status": "pending_approval",
+    "replyText": "Kata, we're truly sorry about your experience at Golden Crust Bakery — especially the service you received. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
+  },
+  {
+    "id": 761,
+    "businessId": 4,
+    "googleReviewId": "demo-1796796011409-0j9c22",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-09 06:00:11",
+    "fetchedAt": "2026-12-09 06:00:11",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at Urban Verde. See you again soon!\n— Urban Verde 🌱",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-09 06:00:11",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 762,
+    "businessId": 5,
+    "googleReviewId": "demo-1796796011475-9yvb99",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-09 06:00:11",
+    "fetchedAt": "2026-12-09 06:00:11",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to Danube Bites — can't wait to welcome you back!\n— Danube Bites crew 🧡",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-09 06:00:11",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
