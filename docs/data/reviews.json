@@ -12325,5 +12325,37 @@
     "repliedAt": "2026-12-09 21:28:38",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 766,
+    "businessId": 2,
+    "googleReviewId": "demo-1796896403982-ck9jxu",
+    "author": "Edit F.",
+    "rating": 3,
+    "text": "Decent overall. Some things were great, others need a bit of polish. A mixed visit.",
+    "postedAt": "2026-12-10 09:53:23",
+    "fetchedAt": "2026-12-10 09:53:23",
+    "status": "pending_approval",
+    "replyText": "Thank you for the balanced feedback, Edit. We hear you on the mixed experience and we're already working on it. We hope to welcome you back to The Rustic Spoon for a flawless visit.\n— The Rustic Spoon Team",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "mixed"
+  },
+  {
+    "id": 767,
+    "businessId": 5,
+    "googleReviewId": "demo-1796896404250-b55iiv",
+    "author": "Jon B.",
+    "rating": 2,
+    "text": "Not our best visit — it felt disorganised and the food took very long to arrive.",
+    "postedAt": "2026-12-10 09:53:24",
+    "fetchedAt": "2026-12-10 09:53:24",
+    "status": "pending_approval",
+    "replyText": "Jon, we're truly sorry about your experience at Danube Bites. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Danube Bites crew 🧡",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
   }
 ]
