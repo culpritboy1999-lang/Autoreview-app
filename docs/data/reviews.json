@@ -12357,5 +12357,37 @@
     "repliedAt": null,
     "topics": [],
     "sentiment": "negative"
+  },
+  {
+    "id": 768,
+    "businessId": 1,
+    "googleReviewId": "demo-1796957903995-3x8mgd",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-11 02:58:23",
+    "fetchedAt": "2026-12-11 02:58:23",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-11 02:58:24",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 769,
+    "businessId": 3,
+    "googleReviewId": "demo-1796957904227-6vfu9a",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-12-11 02:58:24",
+    "fetchedAt": "2026-12-11 02:58:24",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to Golden Crust Bakery — can't wait to welcome you back!\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-11 02:58:24",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
