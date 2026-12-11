@@ -12389,5 +12389,37 @@
     "repliedAt": "2026-12-11 02:58:24",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 770,
+    "businessId": 4,
+    "googleReviewId": "demo-1797015916653-gt1lny",
+    "author": "Edit F.",
+    "rating": 3,
+    "text": "Decent overall. Some things were great, others need a bit of polish. A mixed visit.",
+    "postedAt": "2026-12-11 19:05:16",
+    "fetchedAt": "2026-12-11 19:05:16",
+    "status": "pending_approval",
+    "replyText": "Thank you for the balanced feedback, Edit. We hear you on the mixed experience and we're already working on it. We hope to welcome you back to Urban Verde for a flawless visit.\n— Urban Verde 🌱",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "mixed"
+  },
+  {
+    "id": 771,
+    "businessId": 5,
+    "googleReviewId": "demo-1797015916940-58ezhx",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-11 19:05:16",
+    "fetchedAt": "2026-12-11 19:05:16",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to Danube Bites — can't wait to welcome you back!\n— Danube Bites crew 🧡",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-11 19:05:17",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
