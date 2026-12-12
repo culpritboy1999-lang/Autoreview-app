@@ -12421,5 +12421,21 @@
     "repliedAt": "2026-12-11 19:05:17",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 772,
+    "businessId": 2,
+    "googleReviewId": "demo-1797070335228-33av0x",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-12 10:12:15",
+    "fetchedAt": "2026-12-12 10:12:15",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at The Rustic Spoon. See you again soon!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-12 10:12:15",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
