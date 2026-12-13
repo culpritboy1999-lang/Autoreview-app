@@ -12437,5 +12437,53 @@
     "repliedAt": "2026-12-12 10:12:15",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 773,
+    "businessId": 1,
+    "googleReviewId": "demo-1797127711009-fi7p9i",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-13 02:08:31",
+    "fetchedAt": "2026-12-13 02:08:31",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-13 02:08:31",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 774,
+    "businessId": 2,
+    "googleReviewId": "demo-1797127711169-y7q2z9",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-13 02:08:31",
+    "fetchedAt": "2026-12-13 02:08:31",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to The Rustic Spoon — can't wait to welcome you back!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-13 02:08:31",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 775,
+    "businessId": 3,
+    "googleReviewId": "demo-1797127711250-cj8xnu",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-13 02:08:31",
+    "fetchedAt": "2026-12-13 02:08:31",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to Golden Crust Bakery — can't wait to welcome you back!\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-13 02:08:32",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
