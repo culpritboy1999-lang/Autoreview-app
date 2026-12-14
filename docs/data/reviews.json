@@ -12501,5 +12501,21 @@
     "repliedAt": "2026-12-13 16:20:52",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 777,
+    "businessId": 4,
+    "googleReviewId": "demo-1797230154650-56tlko",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-14 06:35:54",
+    "fetchedAt": "2026-12-14 06:35:54",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to Urban Verde — can't wait to welcome you back!\n— Urban Verde 🌱",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-14 06:35:54",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
