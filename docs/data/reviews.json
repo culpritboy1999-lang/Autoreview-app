@@ -12549,5 +12549,53 @@
     "repliedAt": "2026-12-15 03:01:40",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 780,
+    "businessId": 1,
+    "googleReviewId": "demo-1797377636435-m8svnc",
+    "author": "Jon B.",
+    "rating": 2,
+    "text": "Not our best visit — it felt disorganised and the food took very long to arrive.",
+    "postedAt": "2026-12-15 23:33:56",
+    "fetchedAt": "2026-12-15 23:33:56",
+    "status": "pending_approval",
+    "replyText": "Jon, we're truly sorry about your experience at Café Aroma. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Team Café Aroma ☕",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
+  },
+  {
+    "id": 781,
+    "businessId": 4,
+    "googleReviewId": "demo-1797377636577-z59kjt",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-15 23:33:56",
+    "fetchedAt": "2026-12-15 23:33:56",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to Urban Verde — can't wait to welcome you back!\n— Urban Verde 🌱",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-15 23:33:56",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 782,
+    "businessId": 5,
+    "googleReviewId": "demo-1797377636607-u7nhzb",
+    "author": "Kata M.",
+    "rating": 1,
+    "text": "Honestly disappointing. Rude service and poor quality for the price.",
+    "postedAt": "2026-12-15 23:33:56",
+    "fetchedAt": "2026-12-15 23:33:56",
+    "status": "pending_approval",
+    "replyText": "Kata, we're truly sorry about your experience at Danube Bites — especially the service you received. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Danube Bites crew 🧡",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
   }
 ]
