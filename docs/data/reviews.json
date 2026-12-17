@@ -12789,5 +12789,53 @@
     "repliedAt": "2026-12-17 07:39:52",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 795,
+    "businessId": 1,
+    "googleReviewId": "demo-1797518784538-f1hbkp",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-17 14:46:24",
+    "fetchedAt": "2026-12-17 14:46:24",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-17 14:46:24",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 796,
+    "businessId": 2,
+    "googleReviewId": "demo-1797518784685-ay44zb",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-17 14:46:24",
+    "fetchedAt": "2026-12-17 14:46:24",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at The Rustic Spoon. See you again soon!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-17 14:46:24",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 797,
+    "businessId": 5,
+    "googleReviewId": "demo-1797518784946-9jya82",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-17 14:46:24",
+    "fetchedAt": "2026-12-17 14:46:24",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at Danube Bites. See you again soon!\n— Danube Bites crew 🧡",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-17 14:46:24",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
