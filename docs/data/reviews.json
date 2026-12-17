@@ -12885,5 +12885,37 @@
     "repliedAt": "2026-12-17 19:28:45",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 801,
+    "businessId": 2,
+    "googleReviewId": "demo-1797548301704-jawczh",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-12-17 22:58:21",
+    "fetchedAt": "2026-12-17 22:58:21",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to The Rustic Spoon — can't wait to welcome you back!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-17 22:58:21",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 802,
+    "businessId": 4,
+    "googleReviewId": "demo-1797548301852-duyrn6",
+    "author": "Jon B.",
+    "rating": 2,
+    "text": "Not our best visit — it felt disorganised and the food took very long to arrive.",
+    "postedAt": "2026-12-17 22:58:21",
+    "fetchedAt": "2026-12-17 22:58:21",
+    "status": "pending_approval",
+    "replyText": "Jon, we're truly sorry about your experience at Urban Verde. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Urban Verde 🌱",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
   }
 ]
