@@ -12757,5 +12757,37 @@
     "repliedAt": "2026-12-17 01:29:31",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 793,
+    "businessId": 1,
+    "googleReviewId": "demo-1797493191852-j0q5kv",
+    "author": "Jon B.",
+    "rating": 2,
+    "text": "Not our best visit — it felt disorganised and the food took very long to arrive.",
+    "postedAt": "2026-12-17 07:39:51",
+    "fetchedAt": "2026-12-17 07:39:51",
+    "status": "pending_approval",
+    "replyText": "Jon, we're truly sorry about your experience at Café Aroma. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Team Café Aroma ☕",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
+  },
+  {
+    "id": 794,
+    "businessId": 3,
+    "googleReviewId": "demo-1797493192023-k06jdm",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-17 07:39:52",
+    "fetchedAt": "2026-12-17 07:39:52",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at Golden Crust Bakery. See you again soon!\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-17 07:39:52",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
