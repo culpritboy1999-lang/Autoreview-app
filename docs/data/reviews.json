@@ -13013,5 +13013,37 @@
     "repliedAt": "2026-12-18 07:44:15",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 809,
+    "businessId": 3,
+    "googleReviewId": "demo-1797604387755-h97vhi",
+    "author": "Jon B.",
+    "rating": 2,
+    "text": "Not our best visit — it felt disorganised and the food took very long to arrive.",
+    "postedAt": "2026-12-18 14:33:07",
+    "fetchedAt": "2026-12-18 14:33:07",
+    "status": "pending_approval",
+    "replyText": "Jon, we're truly sorry about your experience at Golden Crust Bakery. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
+  },
+  {
+    "id": 810,
+    "businessId": 5,
+    "googleReviewId": "demo-1797604388065-5lmveo",
+    "author": "Hanna W.",
+    "rating": 4,
+    "text": "Very good experience overall — tiny details kept it from perfect, but I would absolutely return.",
+    "postedAt": "2026-12-18 14:33:08",
+    "fetchedAt": "2026-12-18 14:33:08",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Hanna! We're delighted you enjoyed your visit to Danube Bites — can't wait to welcome you back!\n— Danube Bites crew 🧡",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-18 14:33:08",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
