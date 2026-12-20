@@ -13365,5 +13365,21 @@
     "repliedAt": null,
     "topics": [],
     "sentiment": "negative"
+  },
+  {
+    "id": 831,
+    "businessId": 2,
+    "googleReviewId": "demo-1797735615513-tu4ut9",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-20 03:00:15",
+    "fetchedAt": "2026-12-20 03:00:15",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at The Rustic Spoon. See you again soon!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-20 03:00:15",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
