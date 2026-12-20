@@ -13461,5 +13461,53 @@
     "repliedAt": null,
     "topics": [],
     "sentiment": "negative"
+  },
+  {
+    "id": 837,
+    "businessId": 2,
+    "googleReviewId": "demo-1797794781220-kwh8kj",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-20 19:26:21",
+    "fetchedAt": "2026-12-20 19:26:21",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at The Rustic Spoon. See you again soon!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-20 19:26:21",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 838,
+    "businessId": 3,
+    "googleReviewId": "demo-1797794781396-9wa9ef",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-20 19:26:21",
+    "fetchedAt": "2026-12-20 19:26:21",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Golden Crust Bakery. See you again soon!\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-20 19:26:21",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 839,
+    "businessId": 5,
+    "googleReviewId": "demo-1797794781457-gsgv6u",
+    "author": "Kata M.",
+    "rating": 1,
+    "text": "Honestly disappointing. Rude service and poor quality for the price.",
+    "postedAt": "2026-12-20 19:26:21",
+    "fetchedAt": "2026-12-20 19:26:21",
+    "status": "pending_approval",
+    "replyText": "Kata, we're truly sorry about your experience at Danube Bites — especially the service you received. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Danube Bites crew 🧡",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
   }
 ]
