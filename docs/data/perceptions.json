@@ -1,6 +1,6 @@
 {
   "1": {
-    "about": "Café Aroma collects strongly positive feedback — about 65% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “good” recurring across happy reviews.",
+    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “good” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -40,9 +40,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "65% positive · 10% mixed · 25% negative across 181 reviews.",
+    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 182 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-20 03:00:15"
+    "generatedAt": "2026-12-20 15:22:32"
   },
   "2": {
     "about": "The Rustic Spoon collects strongly positive feedback — about 57% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
@@ -85,10 +85,10 @@
     ],
     "sentimentSummary": "57% positive · 14% mixed · 29% negative across 168 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-20 03:00:15"
+    "generatedAt": "2026-12-20 15:22:32"
   },
   "3": {
-    "about": "Golden Crust Bakery collects strongly positive feedback — about 55% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
+    "about": "Golden Crust Bakery collects strongly positive feedback — about 54% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -127,12 +127,12 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "55% positive · 15% mixed · 30% negative across 150 reviews.",
+    "sentimentSummary": "54% positive · 15% mixed · 30% negative across 151 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-20 03:00:15"
+    "generatedAt": "2026-12-20 15:22:32"
   },
   "4": {
-    "about": "Urban Verde collects strongly positive feedback — about 54% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
+    "about": "Urban Verde collects strongly positive feedback — about 55% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -171,12 +171,12 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "54% positive · 16% mixed · 30% negative across 169 reviews.",
+    "sentimentSummary": "55% positive · 16% mixed · 29% negative across 170 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-20 03:00:15"
+    "generatedAt": "2026-12-20 15:22:32"
   },
   "5": {
-    "about": "Danube Bites collects strongly positive feedback — about 61% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
+    "about": "Danube Bites collects strongly positive feedback — about 60% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -215,8 +215,8 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "61% positive · 13% mixed · 26% negative across 163 reviews.",
+    "sentimentSummary": "60% positive · 13% mixed · 27% negative across 165 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-20 03:00:15"
+    "generatedAt": "2026-12-20 15:22:32"
   }
 }
