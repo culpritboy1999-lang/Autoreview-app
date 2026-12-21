@@ -13589,5 +13589,37 @@
     "repliedAt": null,
     "topics": [],
     "sentiment": "negative"
+  },
+  {
+    "id": 845,
+    "businessId": 1,
+    "googleReviewId": "demo-1797840692748-6r5phm",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-21 08:11:32",
+    "fetchedAt": "2026-12-21 08:11:32",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-21 08:11:32",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 846,
+    "businessId": 5,
+    "googleReviewId": "demo-1797840692996-njnq4x",
+    "author": "Kata M.",
+    "rating": 1,
+    "text": "Honestly disappointing. Rude service and poor quality for the price.",
+    "postedAt": "2026-12-21 08:11:32",
+    "fetchedAt": "2026-12-21 08:11:32",
+    "status": "pending_approval",
+    "replyText": "Kata, we're truly sorry about your experience at Danube Bites — especially the service you received. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Danube Bites crew 🧡",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
   }
 ]
