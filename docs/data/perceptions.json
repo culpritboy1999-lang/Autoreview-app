@@ -1,6 +1,6 @@
 {
   "1": {
-    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “good” recurring across happy reviews.",
+    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “coffee” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -9,6 +9,10 @@
       {
         "name": "Tiny",
         "why": "praised in 30+ reviews"
+      },
+      {
+        "name": "Coffee",
+        "why": "praised in 29+ reviews"
       },
       {
         "name": "Good",
@@ -20,10 +24,6 @@
       },
       {
         "name": "Overall",
-        "why": "praised in 29+ reviews"
-      },
-      {
-        "name": "Details",
         "why": "praised in 29+ reviews"
       }
     ],
@@ -40,16 +40,16 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 185 reviews.",
+    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 186 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-22 00:54:38"
+    "generatedAt": "2026-12-22 15:10:55"
   },
   "2": {
-    "about": "The Rustic Spoon collects strongly positive feedback — about 57% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
+    "about": "The Rustic Spoon collects strongly positive feedback — about 58% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
-        "why": "praised in 40+ reviews"
+        "why": "praised in 41+ reviews"
       },
       {
         "name": "Great",
@@ -83,9 +83,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "57% positive · 14% mixed · 29% negative across 169 reviews.",
+    "sentimentSummary": "58% positive · 14% mixed · 29% negative across 170 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-22 00:54:38"
+    "generatedAt": "2026-12-22 15:10:55"
   },
   "3": {
     "about": "Golden Crust Bakery collects strongly positive feedback — about 55% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
@@ -127,9 +127,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "55% positive · 15% mixed · 31% negative across 154 reviews.",
+    "sentimentSummary": "55% positive · 15% mixed · 30% negative across 156 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-22 00:54:38"
+    "generatedAt": "2026-12-22 15:10:55"
   },
   "4": {
     "about": "Urban Verde collects strongly positive feedback — about 54% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
@@ -171,12 +171,12 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "54% positive · 16% mixed · 30% negative across 171 reviews.",
+    "sentimentSummary": "54% positive · 16% mixed · 30% negative across 172 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-22 00:54:38"
+    "generatedAt": "2026-12-22 15:10:55"
   },
   "5": {
-    "about": "Danube Bites collects strongly positive feedback — about 59% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
+    "about": "Danube Bites collects strongly positive feedback — about 58% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -215,8 +215,8 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "59% positive · 12% mixed · 28% negative across 169 reviews.",
+    "sentimentSummary": "58% positive · 13% mixed · 29% negative across 171 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-22 00:54:38"
+    "generatedAt": "2026-12-22 15:10:55"
   }
 }

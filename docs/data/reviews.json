@@ -13717,5 +13717,53 @@
     "repliedAt": null,
     "topics": [],
     "sentiment": "negative"
+  },
+  {
+    "id": 853,
+    "businessId": 2,
+    "googleReviewId": "demo-1797952254795-5p5a3b",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-22 15:10:54",
+    "fetchedAt": "2026-12-22 15:10:54",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at The Rustic Spoon. See you again soon!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-22 15:10:54",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 854,
+    "businessId": 3,
+    "googleReviewId": "demo-1797952254963-pp70qh",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-22 15:10:54",
+    "fetchedAt": "2026-12-22 15:10:54",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Golden Crust Bakery. See you again soon!\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-22 15:10:55",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 855,
+    "businessId": 5,
+    "googleReviewId": "demo-1797952255007-fub9gf",
+    "author": "Edit F.",
+    "rating": 3,
+    "text": "Decent overall. Some things were great, others need a bit of polish. A mixed visit.",
+    "postedAt": "2026-12-22 15:10:55",
+    "fetchedAt": "2026-12-22 15:10:55",
+    "status": "pending_approval",
+    "replyText": "Thank you for the balanced feedback, Edit. We hear you on the mixed experience and we're already working on it. We hope to welcome you back to Danube Bites for a flawless visit.\n— Danube Bites crew 🧡",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "mixed"
   }
 ]
