@@ -14261,5 +14261,37 @@
     "repliedAt": "2026-12-25 14:26:48",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 887,
+    "businessId": 1,
+    "googleReviewId": "demo-1798228771233-qpswi3",
+    "author": "Kata M.",
+    "rating": 1,
+    "text": "Honestly disappointing. Rude service and poor quality for the price.",
+    "postedAt": "2026-12-25 19:59:31",
+    "fetchedAt": "2026-12-25 19:59:31",
+    "status": "pending_approval",
+    "replyText": "Kata, we're truly sorry about your experience at Café Aroma — especially the service you received. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Team Café Aroma ☕",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
+  },
+  {
+    "id": 888,
+    "businessId": 5,
+    "googleReviewId": "demo-1798228771481-e0wjti",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-12-25 19:59:31",
+    "fetchedAt": "2026-12-25 19:59:31",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to Danube Bites — can't wait to welcome you back!\n— Danube Bites crew 🧡",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-25 19:59:31",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
