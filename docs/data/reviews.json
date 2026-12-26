@@ -14437,5 +14437,21 @@
     "repliedAt": "2026-12-26 16:44:05",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 898,
+    "businessId": 3,
+    "googleReviewId": "demo-1798317332610-2omqw3",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-12-26 20:35:32",
+    "fetchedAt": "2026-12-26 20:35:32",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to Golden Crust Bakery — can't wait to welcome you back!\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-26 20:35:32",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
