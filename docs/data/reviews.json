@@ -14389,5 +14389,53 @@
     "repliedAt": "2026-12-26 10:51:08",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 895,
+    "businessId": 1,
+    "googleReviewId": "demo-1798303445493-ayomq6",
+    "author": "Leo V.",
+    "rating": 5,
+    "text": "Top marks! Friendly faces, great coffee/food and a lovely atmosphere. A new favourite.",
+    "postedAt": "2026-12-26 16:44:05",
+    "fetchedAt": "2026-12-26 16:44:05",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Leo! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-26 16:44:05",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 896,
+    "businessId": 2,
+    "googleReviewId": "demo-1798303445669-c5ikwk",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-12-26 16:44:05",
+    "fetchedAt": "2026-12-26 16:44:05",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to The Rustic Spoon — can't wait to welcome you back!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-26 16:44:05",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 897,
+    "businessId": 5,
+    "googleReviewId": "demo-1798303445717-1qqjx1",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2026-12-26 16:44:05",
+    "fetchedAt": "2026-12-26 16:44:05",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to Danube Bites — can't wait to welcome you back!\n— Danube Bites crew 🧡",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-26 16:44:05",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
