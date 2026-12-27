@@ -14453,5 +14453,37 @@
     "repliedAt": "2026-12-26 20:35:32",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 899,
+    "businessId": 1,
+    "googleReviewId": "demo-1798330586709-y4hbce",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-27 00:16:26",
+    "fetchedAt": "2026-12-27 00:16:26",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at Café Aroma. See you again soon!\n— Team Café Aroma ☕",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-27 00:16:26",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 900,
+    "businessId": 2,
+    "googleReviewId": "demo-1798330586873-oskurz",
+    "author": "Sára J.",
+    "rating": 5,
+    "text": "Absolutely wonderful — warm staff, beautiful space and everything we tried was delicious. Highly recommend!",
+    "postedAt": "2026-12-27 00:16:26",
+    "fetchedAt": "2026-12-27 00:16:26",
+    "status": "auto_replied",
+    "replyText": "Thank you so much, Sára! Reviews like yours make our day at The Rustic Spoon. See you again soon!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2026-12-27 00:16:26",
+    "topics": [],
+    "sentiment": "positive"
   }
 ]
