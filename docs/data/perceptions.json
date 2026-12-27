@@ -1,30 +1,30 @@
 {
   "1": {
-    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “warm”, “tiny” recurring across happy reviews.",
+    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “warm” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
-        "why": "praised in 60+ reviews"
+        "why": "praised in 61+ reviews"
+      },
+      {
+        "name": "Tiny",
+        "why": "praised in 32+ reviews"
       },
       {
         "name": "Warm",
         "why": "praised in 31+ reviews"
       },
       {
-        "name": "Tiny",
+        "name": "Good",
         "why": "praised in 31+ reviews"
       },
       {
-        "name": "Staff",
-        "why": "praised in 30+ reviews"
+        "name": "Experience",
+        "why": "praised in 31+ reviews"
       },
       {
-        "name": "Coffee",
-        "why": "praised in 30+ reviews"
-      },
-      {
-        "name": "Good",
-        "why": "praised in 30+ reviews"
+        "name": "Overall",
+        "why": "praised in 31+ reviews"
       }
     ],
     "thingsToNotice": [
@@ -40,9 +40,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 196 reviews.",
+    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 197 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-27 00:16:26"
+    "generatedAt": "2026-12-27 13:46:16"
   },
   "2": {
     "about": "The Rustic Spoon collects strongly positive feedback — about 56% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
@@ -83,9 +83,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "56% positive · 15% mixed · 28% negative across 179 reviews.",
+    "sentimentSummary": "56% positive · 16% mixed · 28% negative across 180 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-27 00:16:26"
+    "generatedAt": "2026-12-27 13:46:16"
   },
   "3": {
     "about": "Golden Crust Bakery collects strongly positive feedback — about 56% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
@@ -127,12 +127,12 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "56% positive · 14% mixed · 30% negative across 166 reviews.",
+    "sentimentSummary": "56% positive · 14% mixed · 30% negative across 167 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-27 00:16:26"
+    "generatedAt": "2026-12-27 13:46:16"
   },
   "4": {
-    "about": "Urban Verde collects strongly positive feedback — about 55% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
+    "about": "Urban Verde collects strongly positive feedback — about 54% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -171,9 +171,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "55% positive · 16% mixed · 29% negative across 179 reviews.",
+    "sentimentSummary": "54% positive · 16% mixed · 29% negative across 180 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-27 00:16:26"
+    "generatedAt": "2026-12-27 13:46:16"
   },
   "5": {
     "about": "Danube Bites collects strongly positive feedback — about 60% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
@@ -217,6 +217,6 @@
     ],
     "sentimentSummary": "60% positive · 12% mixed · 28% negative across 180 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-27 00:16:26"
+    "generatedAt": "2026-12-27 13:46:16"
   }
 }
