@@ -14693,5 +14693,37 @@
     "repliedAt": "2026-12-28 10:41:07",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 914,
+    "businessId": 1,
+    "googleReviewId": "demo-1798492635672-uxb15w",
+    "author": "Jon B.",
+    "rating": 2,
+    "text": "Not our best visit — it felt disorganised and the food took very long to arrive.",
+    "postedAt": "2026-12-28 21:17:15",
+    "fetchedAt": "2026-12-28 21:17:15",
+    "status": "pending_approval",
+    "replyText": "Jon, we're truly sorry about your experience at Café Aroma. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Team Café Aroma ☕",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
+  },
+  {
+    "id": 915,
+    "businessId": 4,
+    "googleReviewId": "demo-1798492635832-0kb4ei",
+    "author": "Jon B.",
+    "rating": 2,
+    "text": "Not our best visit — it felt disorganised and the food took very long to arrive.",
+    "postedAt": "2026-12-28 21:17:15",
+    "fetchedAt": "2026-12-28 21:17:15",
+    "status": "pending_approval",
+    "replyText": "Jon, we're truly sorry about your experience at Urban Verde. This isn't our standard, and your feedback has gone straight to the team. We'd genuinely love another chance to show you our best.\n— Urban Verde 🌱",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "negative"
   }
 ]
