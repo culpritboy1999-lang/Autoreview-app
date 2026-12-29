@@ -1,14 +1,18 @@
 {
   "1": {
-    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “good” recurring across happy reviews.",
+    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “warm” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
-        "why": "praised in 62+ reviews"
+        "why": "praised in 63+ reviews"
       },
       {
         "name": "Tiny",
         "why": "praised in 33+ reviews"
+      },
+      {
+        "name": "Warm",
+        "why": "praised in 32+ reviews"
       },
       {
         "name": "Good",
@@ -20,10 +24,6 @@
       },
       {
         "name": "Overall",
-        "why": "praised in 32+ reviews"
-      },
-      {
-        "name": "Details",
         "why": "praised in 32+ reviews"
       }
     ],
@@ -40,9 +40,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 200 reviews.",
+    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 201 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-28 21:17:15"
+    "generatedAt": "2026-12-29 11:53:17"
   },
   "2": {
     "about": "The Rustic Spoon collects strongly positive feedback — about 56% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
@@ -83,9 +83,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "56% positive · 15% mixed · 28% negative across 181 reviews.",
+    "sentimentSummary": "56% positive · 16% mixed · 28% negative across 182 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-28 21:17:15"
+    "generatedAt": "2026-12-29 11:53:17"
   },
   "3": {
     "about": "Golden Crust Bakery collects strongly positive feedback — about 56% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
@@ -129,7 +129,7 @@
     ],
     "sentimentSummary": "56% positive · 14% mixed · 30% negative across 169 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-28 21:17:15"
+    "generatedAt": "2026-12-29 11:53:17"
   },
   "4": {
     "about": "Urban Verde collects strongly positive feedback — about 54% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
@@ -173,10 +173,10 @@
     ],
     "sentimentSummary": "54% positive · 16% mixed · 30% negative across 183 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-28 21:17:15"
+    "generatedAt": "2026-12-29 11:53:17"
   },
   "5": {
-    "about": "Danube Bites collects strongly positive feedback — about 60% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
+    "about": "Danube Bites collects strongly positive feedback — about 61% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -184,23 +184,23 @@
       },
       {
         "name": "Enjoyed",
-        "why": "praised in 32+ reviews"
+        "why": "praised in 33+ reviews"
       },
       {
         "name": "Small",
-        "why": "praised in 32+ reviews"
+        "why": "praised in 33+ reviews"
       },
       {
         "name": "Hiccup",
-        "why": "praised in 32+ reviews"
+        "why": "praised in 33+ reviews"
       },
       {
         "name": "Wait",
-        "why": "praised in 32+ reviews"
+        "why": "praised in 33+ reviews"
       },
       {
         "name": "Quality",
-        "why": "praised in 32+ reviews"
+        "why": "praised in 33+ reviews"
       }
     ],
     "thingsToNotice": [
@@ -215,8 +215,8 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "60% positive · 12% mixed · 27% negative across 182 reviews.",
+    "sentimentSummary": "61% positive · 12% mixed · 27% negative across 183 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-28 21:17:15"
+    "generatedAt": "2026-12-29 11:53:17"
   }
 }
