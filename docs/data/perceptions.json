@@ -1,6 +1,6 @@
 {
   "1": {
-    "about": "Café Aroma collects strongly positive feedback — about 64% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “warm” recurring across happy reviews.",
+    "about": "Café Aroma collects strongly positive feedback — about 63% of reviewers rate it 4★ or 5★, with “absolutely”, “tiny”, “warm” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
@@ -40,16 +40,16 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "64% positive · 10% mixed · 26% negative across 204 reviews.",
+    "sentimentSummary": "63% positive · 10% mixed · 26% negative across 205 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-30 15:41:21"
+    "generatedAt": "2026-12-31 09:41:05"
   },
   "2": {
     "about": "The Rustic Spoon collects strongly positive feedback — about 56% of reviewers rate it 4★ or 5★, with “absolutely”, “great”, “lovely” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
-        "why": "praised in 43+ reviews"
+        "why": "praised in 44+ reviews"
       },
       {
         "name": "Great",
@@ -64,11 +64,11 @@
         "why": "praised in 29+ reviews"
       },
       {
-        "name": "Marks",
+        "name": "Wonderful",
         "why": "praised in 28+ reviews"
       },
       {
-        "name": "Friendly",
+        "name": "Staff",
         "why": "praised in 28+ reviews"
       }
     ],
@@ -83,16 +83,16 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "56% positive · 16% mixed · 28% negative across 183 reviews.",
+    "sentimentSummary": "56% positive · 16% mixed · 28% negative across 185 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-30 15:41:21"
+    "generatedAt": "2026-12-31 09:41:05"
   },
   "3": {
     "about": "Golden Crust Bakery collects strongly positive feedback — about 55% of reviewers rate it 4★ or 5★, with “absolutely”, “perfect”, “good” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
-        "why": "praised in 46+ reviews"
+        "why": "praised in 47+ reviews"
       },
       {
         "name": "Perfect",
@@ -127,9 +127,9 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "55% positive · 14% mixed · 31% negative across 170 reviews.",
+    "sentimentSummary": "55% positive · 15% mixed · 30% negative across 172 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-30 15:41:21"
+    "generatedAt": "2026-12-31 09:41:05"
   },
   "4": {
     "about": "Urban Verde collects strongly positive feedback — about 54% of reviewers rate it 4★ or 5★, with “absolutely”, “good”, “experience” recurring across happy reviews.",
@@ -171,16 +171,16 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "54% positive · 16% mixed · 30% negative across 183 reviews.",
+    "sentimentSummary": "54% positive · 16% mixed · 30% negative across 185 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-30 15:41:21"
+    "generatedAt": "2026-12-31 09:41:05"
   },
   "5": {
     "about": "Danube Bites collects strongly positive feedback — about 61% of reviewers rate it 4★ or 5★, with “absolutely”, “enjoyed”, “small” recurring across happy reviews.",
     "famousFor": [
       {
         "name": "Absolutely",
-        "why": "praised in 47+ reviews"
+        "why": "praised in 48+ reviews"
       },
       {
         "name": "Enjoyed",
@@ -215,8 +215,8 @@
       "Visitors exploring the area",
       "Food-first travellers"
     ],
-    "sentimentSummary": "61% positive · 12% mixed · 27% negative across 184 reviews.",
+    "sentimentSummary": "61% positive · 12% mixed · 27% negative across 185 reviews.",
     "engine": "google/gemma-2-9b-it:free",
-    "generatedAt": "2026-12-30 15:41:21"
+    "generatedAt": "2026-12-31 09:41:05"
   }
 }
