@@ -15173,5 +15173,37 @@
     "repliedAt": "2027-01-01 12:00:49",
     "topics": [],
     "sentiment": "positive"
+  },
+  {
+    "id": 944,
+    "businessId": 2,
+    "googleReviewId": "demo-1798834355432-w6db8g",
+    "author": "Mike D.",
+    "rating": 4,
+    "text": "Really enjoyed it. Small hiccup with the wait, but the quality more than made up for it. Will be back.",
+    "postedAt": "2027-01-01 20:12:35",
+    "fetchedAt": "2027-01-01 20:12:35",
+    "status": "auto_replied",
+    "replyText": "Thank you for the kind words, Mike! We're delighted you enjoyed your visit to The Rustic Spoon — can't wait to welcome you back!\n— The Rustic Spoon Team",
+    "replySource": "ai_auto",
+    "repliedAt": "2027-01-01 20:12:35",
+    "topics": [],
+    "sentiment": "positive"
+  },
+  {
+    "id": 945,
+    "businessId": 3,
+    "googleReviewId": "demo-1798834355699-wmpj2n",
+    "author": "Edit F.",
+    "rating": 3,
+    "text": "Decent overall. Some things were great, others need a bit of polish. A mixed visit.",
+    "postedAt": "2027-01-01 20:12:35",
+    "fetchedAt": "2027-01-01 20:12:35",
+    "status": "pending_approval",
+    "replyText": "Thank you for the balanced feedback, Edit. We hear you on the mixed experience and we're already working on it. We hope to welcome you back to Golden Crust Bakery for a flawless visit.\n— Your friends at Golden Crust 🥐",
+    "replySource": "ai_draft",
+    "repliedAt": null,
+    "topics": [],
+    "sentiment": "mixed"
   }
 ]
